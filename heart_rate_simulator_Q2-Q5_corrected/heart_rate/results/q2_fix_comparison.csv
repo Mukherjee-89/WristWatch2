@@ -1,0 +1,4 @@
+interval,mae_1.0,good_1.0,degraded_1.0,no_data_1.0,valid_estimates_1.0,mae_0.5,good_0.5,degraded_0.5,no_data_0.5,valid_estimates_0.5
+Whole recording,1.571729486476608,496,36,68,532,1.52206017974624,497,35,68,532
+Highlighted seconds 575–584,6.423828125,2,3,5,5,4.373046875,1,4,5,5
+Outside highlighted interval,1.525694395029517,494,33,63,527,1.4950109701138516,496,31,63,527

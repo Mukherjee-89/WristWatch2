@@ -1,0 +1,10 @@
+Question 3 parameter sensitivity
+
+Run from this folder:
+    python q3.py
+
+The canonical script in this repository is q3.py. It runs the configured parameter cases over seeds 0, 1, 2, 3, and 4, then writes:
+    results/q3_parameter_sweep_summary.csv
+    results/q3_parameter_sweep_per_seed.csv
+
+Q2 settings held fixed during the sweep: 50% motion subtraction and 5.0 BPM cadence-overlap tolerance (except when cadence tolerance itself is being tested).
